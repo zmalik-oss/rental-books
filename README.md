@@ -6,7 +6,7 @@ This repo is an empty setup for you to fill in with your own properties. **The s
 
 ![Dashboard home page with made-up sample data](docs/img/home.png)
 
-**Try it:** download the repo and open `docs/index.html`. It is a read-only copy of the dashboard and needs no server.
+**[Try the live demo](https://zmalik-oss.github.io/rental-books/)**. It is a read-only copy of the dashboard with sample data.
 
 ## How it works
 
