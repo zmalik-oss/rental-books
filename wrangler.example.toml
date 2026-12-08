@@ -1,0 +1,20 @@
+# Copy to wrangler.toml and fill in your own IDs. wrangler.toml is git-ignored.
+name = "rental-books"
+main = "src/index.js"
+compatibility_date = "2025-09-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+MODEL = "claude-sonnet-5-5"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "rental-books"
+database_id = "YOUR_D1_DATABASE_ID"
+
+[[kv_namespaces]]
+binding = "DOCS"
+id = "YOUR_KV_NAMESPACE_ID"
+
+[triggers]
+crons = ["0 13 * * *"]
