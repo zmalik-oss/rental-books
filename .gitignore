@@ -1,0 +1,12 @@
+node_modules/
+.wrangler/
+wrangler.toml
+.dev.vars
+.env*
+*.txt
+*.xlsx
+*.pdf
+backups/
+db/seed*.sql
+db/migrations/
+db/setup.sql
